@@ -1,0 +1,39 @@
+/* Carte profil */
+.profile-card {
+  background: #2b2a2a;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+  padding: 1.25rem 0.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  width: 200px;
+}
+
+/* Avatar avec initiales */
+.avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+  font-size: 16px;
+}
+
+/* Point de statut */
+.status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+}
+
+.online {
+  background: #639922;
+}
+
+.offline {
+  background: #b4b2a9;
+}
